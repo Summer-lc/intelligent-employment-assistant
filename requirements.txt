@@ -1,0 +1,32 @@
+# Web 框架
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+
+# LangChain 核心库
+langchain==0.3.0
+langchain-core==0.3.0
+langchain-community==0.3.0
+langchain-openai==0.3.0
+langchain-text-splitters==0.3.0
+
+# 向量数据库（faiss-cpu 也可以配合 GPU 使用，如需 GPU 加速向量检索可安装 faiss-gpu）
+faiss-cpu==1.7.4
+# faiss-gpu==1.7.4  # 可选：如需 GPU 加速向量检索，取消注释此行并注释上面的 faiss-cpu
+
+# 文档处理
+python-docx==1.1.0
+lxml>=4.9.0
+
+# 模型和嵌入
+sentence-transformers==2.2.2
+transformers==4.35.2
+
+# 配置和工具
+python-dotenv==1.0.0
+pydantic==1.10.11
+requests==2.31.0
+
+# GPU 支持（使用 GPU 时必须安装）
+accelerate==0.22.0
+torch==2.2.2
+
